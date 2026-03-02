@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>我的导航主页</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="greeting">
+        <span id="greet">你好</span>
+        <span class="date" id="date"></span>
+      </div>
+      <div class="actions">
+        <form id="search-form" class="search">
+          <input id="search-input" type="search" placeholder="搜索网页…" autocomplete="off">
+          <select id="search-engine">
+            <option value="https://www.google.com/search?q=">Google</option>
+            <option value="https://www.baidu.com/s?wd=">百度</option>
+            <option value="https://duckduckgo.com/?q=">DuckDuckGo</option>
+          </select>
+          <button type="submit" aria-label="搜索">🔎</button>
+        </form>
+        <button id="theme-toggle" class="icon-btn" aria-label="切换主题">🌓</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card weather" id="weather-card">
+        <div class="card-head">
+          <h2>天气</h2>
+          <div class="location">
+            <input id="city-input" type="text" placeholder="输入城市名…">
+            <button id="city-search" class="icon-btn" aria-label="搜索城市">📍</button>
+          </div>
+        </div>
+        <div class="current">
+          <div class="current-main">
+            <div id="weather-icon" class="w-icon">☀️</div>
+            <div>
+              <div id="temperature" class="temp">--°</div>
+              <div id="description" class="desc">定位中</div>
+            </div>
+          </div>
+          <div class="meta">
+            <span id="city-name">-</span>
+            <span id="updated-at">-</span>
+          </div>
+        </div>
+        <div class="forecast" id="forecast"></div>
+      </section>
+
+      <section class="card quote">
+        <div class="card-head">
+          <h2>每日金句</h2>
+          <button id="refresh-quote" class="icon-btn" aria-label="换一句">🔄</button>
+        </div>
+        <div class="quote-body">
+          <p id="quote-text">加载中…</p>
+          <p id="quote-from" class="from"></p>
+        </div>
+      </section>
+
+      <section class="card links">
+        <div class="card-head">
+          <h2>常用网站</h2>
+        </div>
+        <div class="links-grid" id="links-grid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
